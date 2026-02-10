@@ -1,4 +1,4 @@
-type Student = {
+interface Student = {
     id: number;
     name: string;
     age: number;
@@ -60,4 +60,5 @@ updateStudentHobby(4, "гитара");
 updateStudentHobby(10, "спорт"); 
 
 console.log("студенты:");
+
 console.log(students);
